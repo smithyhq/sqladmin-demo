@@ -1003,18 +1003,18 @@ wheels = [
 
 [[package]]
 name = "sqladmin"
-version = "0.30.0"
+version = "0.34.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
     { name = "python-multipart" },
-    { name = "sqlalchemy" },
+    { name = "sqlalchemy", extra = ["asyncio"] },
     { name = "starlette" },
     { name = "wtforms" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/01/b9/3a61fcf36ce36da7cafe579b30faa1ce1ae0ec6d22c55badd101fa79d23e/sqladmin-0.30.0.tar.gz", hash = "sha256:06cdb941bce694c4679fd4ed63a70c73e81350db968d74dcc4a56cc933e9d957", size = 1006832, upload-time = "2026-07-28T00:19:50.256Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/82/7f6d26fec8d3d9d2ff045cc7cf2487191b6c615b7aa51ec2a7c49ee0bc63/sqladmin-0.34.0.tar.gz", hash = "sha256:02015bce9bd8eba55ed7d833dc64719239749a0000ebb09252a6027deaba3c1d", size = 1064324, upload-time = "2026-12-14T23:51:29.005Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/1e/7aa5d568c799c23783026894edaf82b0148455703b1cb3e5a0dd0a13623d/sqladmin-0.30.0-py3-none-any.whl", hash = "sha256:eb82dd174f3292801fdbd17489a83539427ae81cc67e4332b743ba26c6f71a7e", size = 1038306, upload-time = "2026-07-28T00:19:48.815Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/97/a42afe6325f4b9a222361b27dabf300949c833f0d4df4639669ac26f444e/sqladmin-0.34.0-py3-none-any.whl", hash = "sha256:01bc77f84b45fc73f805ac570eb9456c4659fd8785421ac633baae359da8073e", size = 1105461, upload-time = "2026-12-14T23:51:27.417Z" },
 ]
 
 [package.optional-dependencies]
@@ -1089,6 +1089,11 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/42/39/f05f0ed54d451156bbed0e23eb0516bcad7cbb9f18b3bf219c786371b3f0/sqlalchemy-2.0.45-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cd337d3526ec5298f67d6a30bbbe4ed7e5e68862f0bf6dd21d289f8d37b7d60b", size = 3522029, upload-time = "2025-12-09T22:13:32.09Z" },
     { url = "https://files.pythonhosted.org/packages/54/0f/d15398b98b65c2bce288d5ee3f7d0a81f77ab89d9456994d5c7cc8b2a9db/sqlalchemy-2.0.45-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:9a62b446b7d86a3909abbcd1cd3cc550a832f99c2bc37c5b22e1925438b9367b", size = 3475142, upload-time = "2025-12-09T22:13:33.739Z" },
     { url = "https://files.pythonhosted.org/packages/bf/e1/3ccb13c643399d22289c6a9786c1a91e3dcbb68bce4beb44926ac2c557bf/sqlalchemy-2.0.45-py3-none-any.whl", hash = "sha256:5225a288e4c8cc2308dbdd874edad6e7d0fd38eac1e9e5f23503425c8eee20d0", size = 1936672, upload-time = "2025-12-09T21:54:52.608Z" },
+]
+
+[package.optional-dependencies]
+asyncio = [
+    { name = "greenlet" },
 ]
 
 [[package]]

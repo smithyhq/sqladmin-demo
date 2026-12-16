@@ -207,7 +207,7 @@ class AllFeaturesAdmin(ModelView, model=AllFeaturesModel):
 
         return user.is_superadmin or obj.user_id == user.id
 
-    async def check_can_export(self, request: Request, obj: AllFeaturesModel) -> bool:
+    async def check_can_export(self, request: Request) -> bool:
         user = get_user_by_session(self.session_maker, request)
 
         return user.is_superadmin
