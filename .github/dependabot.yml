@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Keep the demo on the latest sqladmin release. uv.lock pins the version,
+  # and the demo only redeploys when main changes.
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    allow:
+      - dependency-name: "sqladmin"
